@@ -27,7 +27,7 @@ Plugin para QGIS que integra o modelo **Claude (Anthropic)** diretamente ao ambi
 
 ## 🖼 Demonstração
 
-![Claude QGIS Agent em ação](docs/screenshot.png)
+[![Assista ao vídeo demonstrativo](https://img.youtube.com/vi/pqbIaQMukLU/0.jpg)](https://www.youtube.com/watch?v=pqbIaQMukLU)
 
 ---
 
