@@ -1,0 +1,17 @@
+[general]
+name=Claude QGIS Agent
+qgisMinimumVersion=3.16
+description=Agente de IA (Claude/Anthropic) para controlar o QGIS via linguagem natural em português
+version=1.0.0
+author=Alliance Resin Partners / Leandro Pitol
+email=leandro@allianceresin.com
+about=Plugin que integra o modelo Claude (Anthropic) ao QGIS, permitindo executar operações de geoprocessamento usando comandos em texto simples. Ideal para automação de fluxos GeoRural, análise de imóveis rurais, KML/KMZ, CAR e dados florestais.
+tracker=https://github.com/leandropitol/claude-qgis-agent
+repository=https://github.com/leandropitol/claude-qgis-agent
+homepage=https://allianceresin.com
+category=Plugins
+icon=icons/icon.png
+experimental=False
+deprecated=False
+tags=ai, claude, anthropic, geoprocessamento, automação, PyQGIS, florestal, CAR, KML
+changelog=1.0.0 - Versão inicial com agente Claude integrado
