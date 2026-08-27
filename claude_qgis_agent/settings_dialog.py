@@ -45,7 +45,7 @@ class SettingsDialog(QDialog):
         key_row = QHBoxLayout()
         self.api_key_field = QLineEdit()
         self.api_key_field.setPlaceholderText("sk-ant-api03-...")
-        self.api_key_field.setEchoMode(QLineEdit.Password)
+        self.api_key_field.setEchoMode(QLineEdit.EchoMode.Password)
         self.api_key_field.setStyleSheet("padding: 6px; font-family: monospace;")
 
         self.btn_show = QPushButton("👁")
@@ -53,7 +53,7 @@ class SettingsDialog(QDialog):
         self.btn_show.setCheckable(True)
         self.btn_show.toggled.connect(
             lambda checked: self.api_key_field.setEchoMode(
-                QLineEdit.Normal if checked else QLineEdit.Password
+                QLineEdit.EchoMode.Normal if checked else QLineEdit.EchoMode.Password
             )
         )
 
@@ -98,7 +98,7 @@ class SettingsDialog(QDialog):
 
         # ── Botões ────────────────────────────────────────────────────────────
         buttons = QDialogButtonBox(
-            QDialogButtonBox.Save | QDialogButtonBox.Cancel
+            QDialogButtonBox.StandardButton.Save | QDialogButtonBox.StandardButton.Cancel
         )
         buttons.accepted.connect(self._save)
         buttons.rejected.connect(self.reject)

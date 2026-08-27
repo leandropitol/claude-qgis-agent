@@ -23,9 +23,11 @@ class ClaudeQGISAgent:
         self.iface.addToolBarIcon(self.action)
         self.iface.addPluginToMenu("&Claude QGIS Agent", self.action)
 
+        from qgis.PyQt.QtCore import Qt
+
         self.dock_widget = ClaudeDockWidget(self.iface)
         self.iface.addDockWidget(
-            __import__("qgis.PyQt.QtCore", fromlist=["Qt"]).Qt.RightDockWidgetArea,
+            Qt.DockWidgetArea.RightDockWidgetArea,
             self.dock_widget
         )
         self.dock_widget.hide()

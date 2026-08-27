@@ -75,7 +75,7 @@ class ClaudeDockWidget(QDockWidget):
         main_layout.addLayout(top_bar)
 
         # ── Splitter: chat log + código gerado ───────────────────────────────
-        splitter = QSplitter(Qt.Vertical)
+        splitter = QSplitter(Qt.Orientation.Vertical)
 
         # Chat log
         self.chat_log = QTextEdit()
@@ -195,7 +195,7 @@ class ClaudeDockWidget(QDockWidget):
 
     def _open_settings(self):
         dlg = SettingsDialog(self.iface.mainWindow())
-        dlg.exec_()
+        dlg.exec()
         self._load_settings()
 
     # ── Chat helpers ──────────────────────────────────────────────────────────
@@ -215,7 +215,7 @@ class ClaudeDockWidget(QDockWidget):
         )
         self.chat_log.append(html)
         cursor = self.chat_log.textCursor()
-        cursor.movePosition(QTextCursor.End)
+        cursor.movePosition(QTextCursor.MoveOperation.End)
         self.chat_log.setTextCursor(cursor)
 
     def _clear_chat(self):
